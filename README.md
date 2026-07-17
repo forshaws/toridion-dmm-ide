@@ -1,2 +1,2 @@
 # toridion-dmm-ide
-Release files for DMM Integrated Developer Environment
+Deprecated please use https://github.com/forshaws/dmm-workbench which superceds DMM-IDE as of July 7 2026
